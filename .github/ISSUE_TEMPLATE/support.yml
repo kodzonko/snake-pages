@@ -1,0 +1,21 @@
+name: Snake support / Pomoc
+description: Ask a question or report a problem. Zadaj pytanie lub zgłoś problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Your GitHub username, title and message will be public.** Leave out personal details, email addresses, Game Center names and IDs. Do not attach screenshots or logs.
+
+        **Nazwa Twojego konta GitHub, tytuł i treść zgłoszenia będą publiczne.** Pomiń dane osobowe, adresy e-mail, pseudonimy i identyfikatory Game Center. Nie dołączaj zrzutów ekranu ani dzienników aplikacji.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or problem / Pytanie lub problem
+      description: What happened and what did you expect? Co się stało i jak miała zadziałać gra?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Device and software versions / Urządzenie i wersje oprogramowania
+      description: iPhone, iPad or Mac, OS version and Snake version / iPhone, iPad lub Mac, wersja systemu i wersja gry
